@@ -1,0 +1,41 @@
+# ── PHP / Composer ────────────────────────────────────────
+/vendor/
+composer.phar
+
+# ── Laravel environment & secrets ─────────────────────────
+.env
+.env.*
+!.env.example
+.env.backup
+.env.production
+
+# ── Laravel generated / cache files ───────────────────────
+/bootstrap/cache/*.php
+/public/hot
+/public/storage
+/public/mix-manifest.json
+/public/build
+
+# ── Storage (uploaded files & logs — keep folder, skip contents) ──
+/storage/*.key
+/storage/logs/*
+!/storage/logs/.gitignore
+/storage/framework/cache/data/*
+!/storage/framework/cache/data/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/storage/framework/testing/*
+!/storage/framework/testing/.gitignore
+
+# ── Sanctum / key files ───────────────────────────────────
+auth.json
+_ide_helper.php
+_ide_helper_models.php
+.phpstorm.meta.php
+
+# ── Test / coverage output ────────────────────────────────
+/.phpunit.cache
+/.phpunit.result.cache
+/coverage
